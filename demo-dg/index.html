@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Демо-концепт: All-on-4 в DG Dental Studio</title>
+<style>
+  :root{
+    --bg:#0e0d0b; --panel:#17150f; --line:#2c271c;
+    --gold:#c9a24a; --gold2:#e8cf8a; --text:#f3efe6; --muted:#a59d8a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.5;padding-bottom:84px}
+  a{color:inherit;text-decoration:none}
+  .demo{background:var(--gold);color:#1a1405;font-size:12px;text-align:center;padding:6px 12px;font-weight:600;letter-spacing:.02em}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+  .logo{font-weight:800;font-size:20px;letter-spacing:.04em}
+  .logo span{color:var(--gold)}
+  .logo small{display:block;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:.12em}
+  .hdr-btn{border:1px solid var(--gold);color:var(--gold2);padding:9px 14px;border-radius:999px;font-size:14px}
+
+  .hero{padding:36px 0 44px;display:grid;gap:28px}
+  .tag{display:inline-block;border:1px solid var(--line);color:var(--gold2);font-size:13px;padding:5px 12px;border-radius:999px;margin-bottom:16px}
+  h1{font-size:clamp(30px,6vw,52px);line-height:1.08;font-weight:800}
+  h1 em{font-style:normal;color:var(--gold)}
+  .lead{color:var(--muted);font-size:17px;margin-top:14px;max-width:560px}
+  .price{margin-top:22px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .price b{font-size:clamp(34px,6vw,46px);color:var(--gold2)}
+  .price span{color:var(--muted);font-size:15px}
+  .cta{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1405;font-weight:700;padding:16px 24px;border-radius:14px;margin-top:24px;font-size:16px;border:0;cursor:pointer}
+  .trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;color:var(--muted);font-size:14px}
+  .trust div b{color:var(--text)}
+  .hero-card{background:radial-gradient(120% 120% at 80% 0%,#2a2210 0%,var(--panel) 55%);border:1px solid var(--line);border-radius:22px;padding:22px;min-height:260px;display:flex;flex-direction:column;justify-content:flex-end}
+  .ph{border:1px dashed #4a4130;border-radius:14px;color:var(--muted);font-size:13px;display:flex;align-items:center;justify-content:center;text-align:center;padding:14px}
+  .hero-card .ph{flex:1;margin-bottom:14px;min-height:180px}
+
+  section{padding:46px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(24px,4vw,34px);font-weight:800;margin-bottom:8px}
+  .sub{color:var(--muted);margin-bottom:26px}
+  .grid{display:grid;gap:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}
+  .card h3{font-size:18px;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:15px}
+  .ico{width:42px;height:42px;border-radius:12px;background:#231d10;color:var(--gold2);display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:12px}
+  .incl li{list-style:none;padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:12px}
+  .incl li:last-child{border-bottom:0}
+  .incl li::before{content:"✓";color:var(--gold);font-weight:800}
+  .note{font-size:12px;color:var(--muted);margin-top:10px}
+  .steps .card{position:relative;padding-left:66px}
+  .num{position:absolute;left:18px;top:18px;width:34px;height:34px;border-radius:50%;border:1px solid var(--gold);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-weight:700}
+  .rev .ph{min-height:220px;background:#121009}
+  details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:600;list-style:none}
+  summary::after{content:"+";float:right;color:var(--gold)}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--muted);margin-top:10px;font-size:15px}
+  .final{text-align:center}
+  .final .card{max-width:640px;margin:0 auto;padding:30px 22px}
+  .addr{color:var(--muted);margin-top:12px;font-size:15px}
+  footer{color:var(--muted);font-size:12px;text-align:center;padding:26px 0 10px}
+  .sticky{position:fixed;left:0;right:0;bottom:0;padding:12px 16px;background:rgba(14,13,11,.94);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+  .sticky .cta{margin:0;width:100%;justify-content:center}
+  @media(min-width:820px){
+    .hero{grid-template-columns:1.15fr .85fr;align-items:center}
+    .g3{grid-template-columns:repeat(3,1fr)}
+    .g2{grid-template-columns:repeat(2,1fr)}
+    .sticky{display:none}
+    body{padding-bottom:0}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo">ДЕМО-КОНЦЕПТ для обсуждения · не опубликован · подготовил Муаз</div>
+
+<div class="wrap">
+  <header>
+    <div class="logo">DG <span>DENTAL</span><small>STUDIO · АСТАНА</small></div>
+    <a class="hdr-btn" href="#zapis">WhatsApp</a>
+  </header>
+
+  <div class="hero">
+    <div>
+      <div class="tag">All-on-4 · несъёмные зубы на 4 имплантах</div>
+      <h1>Полный ряд зубов <em>на 4 имплантах</em> - улыбка за 3 дня</h1>
+      <p class="lead">3D-снимок, консультация и хирургия в одной клинике. Полная улыбка за 3 дня, цена под ключ без «от».</p>
+      <div class="price"><b>799 000 ₸</b><span>под ключ на одну челюсть</span></div>
+      <a class="cta" href="#zapis">Записаться на бесплатную консультацию →</a>
+      <div class="trust">
+        <div><b>4.9 ★</b> в 2ГИС</div>
+        <div><b>165</b> отзывов</div>
+        <div><b>Гарантия</b> на работу</div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="ph">Фото или 10-секундное видео:<br>хирург DG в кабинете / улыбка пациента после All-on-4<br>(реальные материалы клиники)</div>
+      <div style="font-size:14px;color:var(--muted)">Консультация бесплатно · План и стоимость фиксируем до начала лечения</div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Почему All-on-4 в DG</h2>
+    <p class="sub">То, чего нет у большинства клиник рядом</p>
+    <div class="grid g3">
+      <div class="card"><div class="ico">◎</div><h3>3D-снимок на месте</h3><p>3D-снимок делаем на месте в день консультации. Врач сразу видит кость и говорит, подходит ли All-on-4.</p></div>
+      <div class="card"><div class="ico">⚒</div><h3>Улыбка за 3 дня</h3><p>Временные несъёмные зубы фиксируются быстро - без долгих месяцев без зубов.</p></div>
+      <div class="card"><div class="ico">✓</div><h3>Цена под ключ</h3><p>799 000 ₸ - и вы заранее знаете итоговую сумму. Без «от» и неожиданных доплат.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Что входит в 799 000 ₸</h2>
+    <p class="sub">Одна челюсть, всё включено</p>
+    <div class="card">
+      <ul class="incl">
+        <li>Консультация хирурга-имплантолога</li>
+        <li>КТ (3D-снимок челюсти)</li>
+        <li>4 импланта и операция</li>
+        <li>Временный несъёмный протез</li>
+        <li>Постоянный несъёмный протез</li>
+        <li>Контрольные осмотры</li>
+      </ul>
+      <p class="note">* Состав пакета на демо - пример. Точный список подставим со слов клиники.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Как проходит лечение</h2>
+    <p class="sub">Сроки на каждом этапе определяет врач после КТ</p>
+    <div class="grid g2 steps">
+      <div class="card"><div class="num">1</div><h3>Консультация и КТ</h3><p>Бесплатная консультация, 3D-снимок на месте. Врач объясняет, подходит ли вам All-on-4.</p></div>
+      <div class="card"><div class="num">2</div><h3>План и стоимость</h3><p>Фиксируем план лечения и итоговую цену до начала - без сюрпризов.</p></div>
+      <div class="card"><div class="num">3</div><h3>Установка имплантов</h3><p>Ставим 4 импланта под анестезией и фиксируем временные несъёмные зубы.</p></div>
+      <div class="card"><div class="num">4</div><h3>Постоянные зубы</h3><p>После приживления изготавливается постоянный протез.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Отзывы пациентов</h2>
+    <p class="sub">Реальные истории - лучшее доказательство</p>
+    <div class="grid g3 rev">
+      <div class="ph">Видео-отзыв пациента после All-on-4<br>(из Instagram клиники)</div>
+      <div class="ph">Видео-отзыв пациента<br>(из Instagram клиники)</div>
+      <div class="ph">Скриншоты отзывов из 2ГИС<br>4.9 ★ · 165 отзывов</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Частые вопросы</h2>
+    <p class="sub">Отвечаем до того, как вы спросите</p>
+    <details><summary>Это больно?</summary><p>Операция проходит под анестезией. Врач заранее расскажет, как пройдёт день операции и восстановление.</p></details>
+    <details><summary>Можно ли, если не хватает кости?</summary><p>Часто да - All-on-4 как раз рассчитана на такие случаи. Точно скажет врач после КТ.</p></details>
+    <details><summary>Сколько я буду без зубов?</summary><p>После установки имплантов фиксируются временные несъёмные зубы. Сроки врач называет на консультации.</p></details>
+    <details><summary>Есть рассрочка?</summary><p>Условия оплаты уточняйте у администратора в WhatsApp.</p></details>
+    <details><summary>Какая гарантия?</summary><p>Клиника даёт гарантию на работу. Условия гарантии фиксируются в договоре.</p></details>
+  </div>
+</section>
+
+<section class="final" id="zapis">
+  <div class="wrap">
+    <div class="card">
+      <h2>Узнайте, подходит ли вам All-on-4</h2>
+      <p class="sub" style="margin-bottom:0">Бесплатная консультация. Напишите в WhatsApp - администратор подберёт время.</p>
+      <a class="cta" href="#zapis">Написать в WhatsApp →</a>
+      <p class="addr">📍 Астана, ул. Жошы хан, 27 · DG Dental Studio</p>
+    </div>
+  </div>
+</section>
+
+<footer>Демо-концепт посадочной страницы. Тексты, цены и фото - пример, финальная версия согласуется с клиникой.</footer>
+
+<div class="sticky"><a class="cta" href="#zapis">Бесплатная консультация в WhatsApp</a></div>
+
+</body>
+</html>
